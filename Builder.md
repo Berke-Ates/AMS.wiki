@@ -15,7 +15,7 @@ Includes all the js files in "assets/js" and as well as the "*.js.php" files in 
 Includes all the css files in "assets/css" and as well as the "*.css.php" files in "assets/css". The "*.css.php" files will get executed like any other php file and then included as a css. Also includes the site specific css files in the site folder and the css files of the modules.
 
 ## `Builder::loadFonts()`
-Includes all the fonts in "assets/fonts". Must be a "*.ttf" file.
+Includes all the fonts in "assets/fonts". Must be a "*.ttf" or "*.otf" file.
 
 ## `Builder::getLoc()`
 > `$return::String` The name of the current location
