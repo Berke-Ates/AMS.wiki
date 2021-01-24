@@ -44,11 +44,11 @@ Simply returns the config object of the module.
 
 Simply returns the path to the root folder of the module.
 
-## `ModMan::addInit($func)`
-> `$func::Function` The function to call for initialization
+## `ModMan::addInit($class)`
+> `$class::Class` The class to call init on
 
-Adds the provided function to the init queue. Useful if the module's init code depends on other modules being loaded already (removes race condition).
+Adds the provided class to the init queue. Useful if the module's init code depends on other modules being loaded already (removes race condition).
 
 ## `ModMan::init()`
 
-Calls all the init functions in the init queue and clears the queue. 
+Calls `init()` on all the classes in the init queue. Make sure that added classes have a static `init()` function.
