@@ -1,4 +1,5 @@
 # Builder
+Includes all php files in "build/php" on init.
 
 ## `Builder::loadPart($part)`
 > `$part::String` The name of the part in the parts folder
