@@ -21,3 +21,23 @@ Includes all the fonts in "assets/fonts". Must be a "\*.ttf" or "\*.otf" file.
 > `$return::String` The name of the current location
 
 Returns the name of the current location for site specific functions (e.g. including a js only on a couple sites)
+
+## `Builder::addJS($path)`
+> `$path::String` The path to the js file
+
+Allows you to add any js file to the queue. Will be loaded by `Builder::loadJS()`.
+
+## `Builder::addCSS($path)`
+> `$path::String` The path to the css file
+
+Allows you to add any css file to the queue. Will be loaded by `Builder::loadCSS()`.
+
+## `Builder::addDJS($path)`
+> `$path::String` The path to the "\*.js.php" file
+
+Allows you to add any "\*.js.php" file to the queue. Will be loaded by `Builder::loadJS()`.
+
+## `Builder::addDSS($path)`
+> `$path::String` The path to the "\*.css.php" file
+
+Allows you to add any "\*.css.php" file to the queue. Will be loaded by `Builder::loadCSS()`.
