@@ -42,6 +42,11 @@ Allows you to add any "\*.js.php" file to the queue. Will be loaded by `Builder:
 
 Allows you to add any "\*.css.php" file to the queue. Will be loaded by `Builder::loadCSS()`.
 
+## `Builder::addFont($path)`
+> `$path::String` The path to the font file
+
+Allows you to add any font to the queue. Will be loaded by `Builder::loadFonts()`.
+
 ## `Builder::addLoc($name,$path)`
 > `$name::String` The location name  
 `$path::String` The path to the html/phtml/php
