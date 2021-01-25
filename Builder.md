@@ -20,7 +20,7 @@ Includes all the fonts in "assets/fonts". Must be a "\*.ttf" or "\*.otf" file.
 ## `Builder::getLoc()`
 > `$return::String` The name of the current location
 
-Returns the name of the current location for site specific functions (e.g. including a js only on a couple sites)
+Returns the name of the current location for site specific functions (e.g. including a js only on a couple sites). Will return a path instead if a custom location has been defined by `Builder::addLoc($name,$path)`.
 
 ## `Builder::addJS($path)`
 > `$path::String` The path to the js file
@@ -41,3 +41,9 @@ Allows you to add any "\*.js.php" file to the queue. Will be loaded by `Builder:
 > `$path::String` The path to the "\*.css.php" file
 
 Allows you to add any "\*.css.php" file to the queue. Will be loaded by `Builder::loadCSS()`.
+
+## `Builder::addLoc($name,$path)`
+> `$name::String` The location name  
+`$path::String` The path to the html/phtml/php
+
+Allows you to add custom locations. These have priority over the sites in the sites folder.
