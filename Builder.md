@@ -53,3 +53,19 @@ Allows you to add any font to the queue. Will be loaded by `Builder::loadFonts()
 `$path::String` The path to the html/phtml/php
 
 Allows you to add custom locations. These have priority over the sites in the sites folder.
+
+## `Builder::startHead()`
+
+Starts the head section of the html.
+
+## `Builder::startBody()`
+
+Closes the head section and starts the body section.
+
+## `Builder::end()`
+
+Closes the body section.
+
+## `Builder::clear()`
+
+Clears all the html that has been generated so far.
