@@ -1,4 +1,4 @@
-# Logger
+# PHP Functions
 
 ## `Logger::log($text, $level="INFO", $path="Unknown", $verbose=false)`
 > `$text::String` The text you want to log  
