@@ -1,4 +1,4 @@
-# ModMan
+# PHP Functions
 
 The ModMan (Module Manager) is the only class that is not modular. It's used to load modules, check dependencies, check for a valid config file etc. It is a purely static class.
 
