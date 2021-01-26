@@ -44,11 +44,6 @@ Simply returns the config object of the module.
 
 Simply returns the path to the root folder of the module.
 
-## `ModMan::addInit($func)`
-> `$func::String` The function to call as init
-
-Adds the provided function to the init queue. Useful if the module's init code depends on other modules being loaded already (removes race condition).
-
 ## `ModMan::init()`
 
-Calls all the functions in the init queue. 
+Calls all the init functions specified in the config file.
