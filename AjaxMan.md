@@ -11,9 +11,6 @@ Adds the function to the possible callable ajax functions.
 
 Deletes all the produced output so far and json encodes the message to send back to the calling js.
 
-
-***
-
 # JS Functions
 
 ## `getAjax(funcName, formdata, callback)`
