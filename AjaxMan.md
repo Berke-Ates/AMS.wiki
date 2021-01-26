@@ -1,4 +1,4 @@
-# AjaxMan
+# PHP Functions
 
 ## `AjaxMan::add($name, $func)`
 > `$name::String` The name to bind the function to  
@@ -14,7 +14,7 @@ Deletes all the produced output so far and json encodes the message to send back
 
 ***
 
-# JS functions
+# JS Functions
 
 ## `getAjax(funcName, formdata, callback)`
 > `funcName::String` The name that was used in `AjaxMan::add($name, $func)`  
