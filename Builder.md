@@ -1,4 +1,4 @@
-# Builder
+# PHP Functions
 Includes all php files in "build/php" on init.
 
 ## `Builder::loadPart($part)`
