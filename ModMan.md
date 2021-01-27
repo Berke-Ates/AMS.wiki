@@ -41,6 +41,12 @@ Simply includes the module.
 
 Simply returns the config object of the module.
 
+## `ModMan::setConfig($mod,$config)`
+> `$mod::String` The name of the module (= folder name)  
+`$config::Config Object` The config object to save
+
+Encodes the config to json and saves it in the module's config.json file.
+
 ## `ModMan::getRoot($mod)`
 
 > `$mod::String` The name of the module (= folder name)  
