@@ -4,7 +4,13 @@ Includes all php files in "build/php" on init.
 ## `Builder::loadPart($part)`
 > `$part::String` The name of the part in the parts folder
 
-Includes the part from "build/parts".
+Includes the part from "build/parts" and custom parts.
+
+## `Builder::addPart($name, $path)`
+> `$name::String` The name of the part  
+`$path::String` The path to the part
+
+Adds the part to the pool of parts. Can be loaded with `Builder::loadPart($part)`.
 
 ## `Builder::loadSite()`
 Includes the current site from the "build/sites" folder. The current site is determined by `$_GET['loc']`. Loads the specified homepage if the location is undefined. Loads the specified 404 page if the site could not be found.
