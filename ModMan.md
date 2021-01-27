@@ -2,6 +2,10 @@
 
 The ModMan (Module Manager) is the only class that is not modular. It's used to load modules, check dependencies, check for a valid config file etc. It is a purely static class.
 
+## `ModMan::getModRoots()`
+
+Returns an array of the root paths of all the modules.
+
 ## `ModMan::check($mod, $verbose = false)`
 
 > `$mod::String` The name of the module (= folder name)  
