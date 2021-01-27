@@ -76,7 +76,7 @@ Closes the head section and starts the body section.
 
 ## `Builder::end()`
 
-Closes the body section.
+Closes the body section and ends the php execution.
 
 ## `Builder::clear()`
 
